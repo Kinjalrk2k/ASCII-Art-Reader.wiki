@@ -1,6 +1,7 @@
 Hello World! Welcome to the ASCII-Art-Reader wiki!
 
-> Boredom is the feeling that everything is a waste of time; serenity, that nothing is. _-Thomas Szasz_
+> Boredom is the feeling that everything is a waste of time; serenity, that nothing is. 
+> _-Thomas Szasz_
 
 You must be surely bored with the "consolas" fon in your console window and want something new.
 
