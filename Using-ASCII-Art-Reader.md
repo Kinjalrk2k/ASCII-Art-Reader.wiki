@@ -53,13 +53,14 @@ Hence, if you want to view your menu on a position 5 on the X-axis and 3 on the 
 
 *Note: The first line in the X-axis and Y-Axis is each noted as zero i.e, the abscissa = 0 and the ordinate = 0, respectively. Thus, a position of (5,0) means that it's on the X-Axis(Horizontally, the first line) and (0,3) means that it's on the Y-Axis(vertically, the first line).
 
-#Step 5:
+# Step 5:
 ### Use the function!
 To use the function, use the following command
 ````c++
 ascii_art("art.txt", x, y);
 ````
 Here art.txt should be replaced with the name of the file, you have used to store the ASCII art(with the full directory, if not in the root directory of the program)
+
 x and y are integer variables denoting the starting position of printing the art, which you figured out in the previous step.
 
 if you want to print the art at (5,3), use it like this:
