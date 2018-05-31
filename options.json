@@ -1,0 +1,9 @@
+{
+  "rules":
+    "order": [
+      "Home.md",
+      "Using ASCII Art Reader (Short Guide).md",
+      "Using ASCII Art Reader (Long Guide).md",
+      "CmsMethods"
+    ]
+}
