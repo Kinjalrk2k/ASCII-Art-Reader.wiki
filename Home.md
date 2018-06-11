@@ -1,7 +1,6 @@
 Hello World! Welcome to the ASCII-Art-Reader wiki!
 >Art is pattern informed by sensibility.
 >>_~Herbert Read_
-Read more at: https://www.brainyquote.com/quotes/herbert_read_171341?src=t_art
 
 You must be surely bored with the "consolas" fon in your console window and want something new.
 
